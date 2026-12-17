@@ -1,0 +1,129 @@
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+}
+header {
+  background-color: #5b4636;
+  padding: 10px 20px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.logo img {
+  height: 50px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a{
+  color: white;
+  text-decoration: none;
+}
+.nav-links a:hover {
+  text-decoration: underline;
+}
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background-color: #f3ece4;
+}
+.cta-button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #b5734a;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+#services {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+.services-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.service {
+  flex: 1 1 250px;
+  background-color: white;
+  border: 1px solid #e5ddd3;
+  border-radius: 8px;
+  padding: 16px;
+}
+.service img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+html {
+  scroll-behavior: smooth;
+}
+#about {
+  padding: 60px 20px;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+#contact {
+  padding: 60px 20px;
+  background-color: #f3ece4;
+  text-align: center;
+}
+.contact-form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #d8cdbf;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+.contact-form button {
+  margin-top: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+  .hero {
+    padding: 50px 20px;
+  
+  }
+  
+}
